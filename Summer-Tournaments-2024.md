@@ -13,7 +13,7 @@
 | Sat 22 June 2024 | Castle | England | castlekc@hotmail.com | |
 | Sat 13 July 2024 | Exeter | England | exeter.korfball@gmail.com | |
 | Sat 13 July 2024 | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk | |
-| Sat/Sun 13/14 July 2024 | Nitra | Slovakia | kknitra@gmail.com | | [Facebook Page](https://www.facebook.com/IKWNitra/) |
+| Sat/Sun 13/14 July 2024 | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
 | Sat 10 August 2024 | Leicester | England | leicesterweekend@gmail.com | [Google Docs Form](https://docs.google.com/forms/d/e/1FAIpQLSeA4VxdXgqtjB67jdWqHju-zbYP-ZC51PWTAIWlw7n_GBlGnA/viewform?usp=sf_link) |
 
 # What other tournaments might there be?
