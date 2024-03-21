@@ -21,7 +21,6 @@
 
 | Date | Name/Location | Country | Contact | Additional details |
 | --- | --- | --- | --- | --- | 
-| June (TBC) | Sheffield | England | sheffieldcitykorf@gmail.com | |
 | June (TBC) | Croydon, London | England | tournament@croydonkorfball.com | |
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com | |
 | August (TBC) | Oxford | England | oxfordcitykorfballtournament@gmail.com | |
