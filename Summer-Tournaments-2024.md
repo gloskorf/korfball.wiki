@@ -7,6 +7,7 @@
 | Sat 25 May 2024 | UEA, Norwich | England | uea.korfball@uea.ac.uk | [Google Docs Form](https://docs.google.com/forms/d/e/1FAIpQLSelv1Uy4BUWo2XYfOBnqkNizdRKu4gqFaBu7TgZNbULvG1eiw/viewform?usp=sf_link) 
 | Sat 25 May 2024 | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 1 June 2024 | Gloucester | England | gloskorf@yahoo.co.uk | |
+| Sat 1 June 2024 | Sheffield | England | sheffieldcitykorf@gmail.com | |
 | Sat 1 June 2024 | Bristol University | England | korfballbristoluni@gmail.com | University (and alumni!) teams |
 | Sun 9 June 2024 | Nomads, London | England | info@nomadskorfball.com | |
 | Sat 22 June 2024 | Bristol | England | bristolkorfballtournament@gmail.com | [Google Docs Form](https://forms.gle/a3kHw7rpHkgDzQxFA) |
