@@ -4,6 +4,7 @@
 | --- | --- | --- | --- | --- |
 | Sat 11 May 2024  | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk |  |
 | Sun 12 May 2024 | Dundee (Astro) | Scotland | korfballdundee@gmail.com | |
+| Sat/Sun 18/19 May 2024 | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr | |
 | Sat 25 May 2024 | UEA, Norwich | England | uea.korfball@uea.ac.uk | [Google Docs Form](https://docs.google.com/forms/d/e/1FAIpQLSelv1Uy4BUWo2XYfOBnqkNizdRKu4gqFaBu7TgZNbULvG1eiw/viewform?usp=sf_link) 
 | Sat 25 May 2024 | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 1 June 2024 | Gloucester | England | gloskorf@yahoo.co.uk | |
