@@ -17,6 +17,7 @@
 | Sat 13 July 2024 | Exeter | England | exeter.korfball@gmail.com | |
 | Sat 13 July 2024 | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk | |
 | Sat/Sun 13/14 July 2024 | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
+| Sat 3 August 2024 | Oxford | England| oxfordcitykorfballtournament@gmail.com |  |
 | Sat 10 August 2024 | Leicester | England | leicesterweekend@gmail.com | [Google Docs Form](https://docs.google.com/forms/d/e/1FAIpQLSeA4VxdXgqtjB67jdWqHju-zbYP-ZC51PWTAIWlw7n_GBlGnA/viewform?usp=sf_link) |
 | Sat 17 August 2024 | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com | |
 | Sat 17 August 2024 | Didcot | England | didcotkorfball@hotmail.co.uk | [Google Docs Form](https://forms.gle/g8DNDNxCQUbDYqpe9) |
@@ -26,7 +27,6 @@
 | Date | Name/Location | Country | Contact | Additional details |
 | --- | --- | --- | --- | --- | 
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com | |
-| August (TBC) | Oxford | England | oxfordcitykorfballtournament@gmail.com | |
 
 # FAQs
 
