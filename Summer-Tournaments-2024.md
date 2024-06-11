@@ -21,6 +21,8 @@
 | Sat 10 August 2024 | Leicester | England | leicesterweekend@gmail.com | [Google Docs Form](https://docs.google.com/forms/d/e/1FAIpQLSeA4VxdXgqtjB67jdWqHju-zbYP-ZC51PWTAIWlw7n_GBlGnA/viewform?usp=sf_link) |
 | Sat 17 August 2024 | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com | |
 | Sat 17 August 2024 | Didcot | England | didcotkorfball@hotmail.co.uk | [Google Docs Form](https://forms.gle/g8DNDNxCQUbDYqpe9) |
+| Sat 17 August 2024 | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com | |
+
 
 # What other tournaments might there be?
 
