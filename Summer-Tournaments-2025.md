@@ -2,6 +2,7 @@
 
 | Date |  Name/Location | Country | Contact | Additional details |
 | --- | --- | --- | --- | --- |
+| Sat/Sun 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 7 June 2025 | Gloucester | England | gloskorf@yahoo.co.uk | |
 | Sat 9 August 2025 | Leicester | England | leicesterweekend@gmail.com | |
 
@@ -13,7 +14,6 @@
 | May (TBC) | Dundee (Astro) | Scotland | korfballdundee@gmail.com | |
 | May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr | |
 | May (TBC) | UEA, Norwich | England | uea.korfball@uea.ac.uk | |
-| May (TBC) | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | June (TBC) | Sheffield | England | sheffieldcitykorf@gmail.com | |
 | June (TBC) | Bristol University | England | korfballbristoluni@gmail.com | |
 | June (TBC) | Nomads, London | England | info@nomadskorfball.com | |
