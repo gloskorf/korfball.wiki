@@ -2,7 +2,7 @@
 
 | Date |  Name/Location | Country | Contact | Additional details |
 | --- | --- | --- | --- | --- |
-| Sat/Sun 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
+| Sat/Sun 17/18 May 2025 | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 7 June 2025 | Gloucester | England | gloskorf@yahoo.co.uk | |
 | Sat 9 August 2025 | Leicester | England | leicesterweekend@gmail.com | |
 
