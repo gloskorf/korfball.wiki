@@ -4,6 +4,7 @@
 | --- | --- | --- | --- | --- |
 | Sat/Sun 17/18 May 2025 | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 7 June 2025 | Gloucester | England | gloskorf@yahoo.co.uk | |
+| Sat/Sun 12/13 July 2025 | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
 | Sat 9 August 2025 | Leicester | England | leicesterweekend@gmail.com | |
 
 # What other tournaments might there be?
@@ -22,7 +23,6 @@
 | June (TBC) | Croydon, London | England | tournament@croydonkorfball.com | |
 | July (TBC) | Exeter | England | exeter.korfball@gmail.com | |
 | July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk | |
-| July (TBC) | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com | |
 | August (TBC) | Oxford | England| oxfordcitykorfballtournament@gmail.com |  |
 | August (TBC) | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com | |
