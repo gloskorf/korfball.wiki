@@ -2,6 +2,7 @@
 
 | Date |  Name/Location | Country | Contact | Additional details |
 | --- | --- | --- | --- | --- |
+| Sat/Sun 12/13 Apr 2025 | E.S.K.V. Attila | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | Students Only! |
 | Sat/Sun 17/18 May 2025 | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 7 June 2025 | Gloucester | England | gloskorf@yahoo.co.uk | |
 | Sat/Sun 12/13 July 2025 | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
@@ -28,6 +29,7 @@
 | August (TBC) | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com | |
 | August (TBC) | Didcot | England | didcotkorfball@hotmail.co.uk |  |
 | August (TBC) | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com | |
+| August (TBC) | Velocitas, Leiderdorp | Netherlands | | |
 
 # FAQs
 
