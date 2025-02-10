@@ -16,7 +16,6 @@
 | Date | Name/Location | Country | Contact | Additional details |
 | --- | --- | --- | --- | --- | 
 | May (TBC)  | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk |  |
-
 | May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr | |
 | May (TBC) | UEA, Norwich | England | uea.korfball@uea.ac.uk | |
 | June (TBC) | Sheffield | England | sheffieldcitykorf@gmail.com | |
