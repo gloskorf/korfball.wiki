@@ -5,7 +5,7 @@
 | Sat 12 Apr 2025 | Glasgow | Scotland | glasgowkorfball@gmail.com | |
 | Sat/Sun 12/13 Apr 2025 | E.S.K.V. Attila | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | Students Only! |
 | Sat/Sun 17/18 May 2025 | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
-| Sat 31 May | Gloucester | England | gloskorf@yahoo.co.uk | |
+| Sat 31 May 2025 | Gloucester | England | gloskorf@yahoo.co.uk | |
 | Sun 1 June 2025 | Dundee | Scotland | korfballdundee@gmail.com | Astro |
 | Sat/Sun 12/13 July 2025 | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
 | Sat 19 July 2025 | Exeter | England | exeter.korfball@gmail.com | |
