@@ -2,15 +2,15 @@
 
 | Date |  Name | Country | Contact | Venue |
 | --- | --- | --- | --- | --- |
-| Sat 12 Apr | Glasgow | Scotland | glasgowkorfball@gmail.com / [Instagram](https://www.instagram.com/p/DFYWqdWOPb4/?utm_source=ig_web_button_share_sheet) | [Strathclyde Sport](https://maps.app.goo.gl/LyWAWzfzQ5nmEBHd8) |
-| Sat/Sun 12/13 Apr | E.S.K.V. Attila (Students only) | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | [Student Sports Centre, Eindhoven](https://maps.app.goo.gl/PwSufhMimhuR8WPA7) |
-| Sat/Sun 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | [Gymnase de Villaine](https://maps.app.goo.gl/kDiApFgcHJsgCHXUA) |
-| Sat 31 May | Gloucester | England | gloskorf@yahoo.co.uk | [Old Richians RFC](https://maps.app.goo.gl/xZDcXdivpiE57zW9A) |
-| Sun 1 June | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
-| Sat 14 June | Bristol | England | bristolkorfballtournament@gmail.com | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
-| Sat/Sun 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
-| Sat 19 July | Exeter | England | exeter.korfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
-| Sat 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
+| 12 Apr | Glasgow | Scotland | glasgowkorfball@gmail.com / [Instagram](https://www.instagram.com/p/DFYWqdWOPb4/?utm_source=ig_web_button_share_sheet) | [Strathclyde Sport](https://maps.app.goo.gl/LyWAWzfzQ5nmEBHd8) |
+| 12/13 Apr | E.S.K.V. Attila (Students only) | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | [Student Sports Centre, Eindhoven](https://maps.app.goo.gl/PwSufhMimhuR8WPA7) |
+| 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | [Gymnase de Villaine](https://maps.app.goo.gl/kDiApFgcHJsgCHXUA) |
+| 31 May | Gloucester | England | gloskorf@yahoo.co.uk | [Old Richians RFC](https://maps.app.goo.gl/xZDcXdivpiE57zW9A) |
+| 1 June | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
+| 14 June | Bristol | England | bristolkorfballtournament@gmail.com | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
+| 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
+| 19 July | Exeter | England | exeter.korfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
+| 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
 
 # What other tournaments might there be?
 
