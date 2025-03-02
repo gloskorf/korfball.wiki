@@ -6,7 +6,7 @@
 | Sat/Sun 12/13 Apr | E.S.K.V. Attila | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | Students Only! |
 | Sat/Sun 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | |
 | Sat 31 May | Gloucester | England | gloskorf@yahoo.co.uk | Old Richians RFC |
-| Sun 1 June | Dundee | Scotland | korfballdundee@gmail.com | Astro |
+| Sun 1 June | Dundee | Scotland | korfballdundee@gmail.com | Astro at Dundee International Sports Centre (DD4 7AA)  |
 | Sat 14 June | Bristol | England | bristolkorfballtournament@gmail.com | Cotham Rugby Club |
 | Sat/Sun 12/13 July | Nitra | Slovakia | kknitra@gmail.com | [Facebook Page](https://www.facebook.com/IKWNitra/) |
 | Sat 19 July | Exeter | England | exeter.korfball@gmail.com | |
