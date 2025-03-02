@@ -1,6 +1,6 @@
 # Confirmed Dates
 
-| Date |  Name/Location | Country | Contact | Venue | Additional details |
+| Date |  Name | Country | Contact | Venue | Additional details |
 | --- | --- | --- | --- | --- | --- |
 | Sat 12 Apr | Glasgow | Scotland | glasgowkorfball@gmail.com | [Strathclyde Sport](https://maps.app.goo.gl/LyWAWzfzQ5nmEBHd8) | [Insta post](https://www.instagram.com/p/DFYWqdWOPb4/?utm_source=ig_web_button_share_sheet) |
 | Sat/Sun 12/13 Apr | E.S.K.V. Attila | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | [Student Sports Centre, Eindhoven](https://maps.app.goo.gl/PwSufhMimhuR8WPA7) | Students Only |
@@ -14,23 +14,23 @@
 
 # What other tournaments might there be?
 
-| Date | Name/Location | Country | Contact | Additional details |
-| --- | --- | --- | --- | --- | 
-| May (TBC)  | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk |  |
-| May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr | |
-| May (TBC) | UEA, Norwich | England | uea.korfball@uea.ac.uk | |
-| June (TBC) | Sheffield | England | sheffieldcitykorf@gmail.com | |
-| June (TBC) | Bristol University | England | korfballbristoluni@gmail.com | |
-| June (TBC) | Nomads, London | England | info@nomadskorfball.com | |
-| June (TBC) | Castle | England | castlekc@hotmail.com | |
-| June (TBC) | Croydon, London | England | tournament@croydonkorfball.com | |
-| July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk | |
-| July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com | |
-| August (TBC) | Oxford | England| oxfordcitykorfballtournament@gmail.com |  |
-| August (TBC) | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com | |
-| August (TBC) | Didcot | England | didcotkorfball@hotmail.co.uk |  |
-| August (TBC) | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com | |
-| August (TBC) | Velocitas, Leiderdorp | Netherlands | | |
+| Date | Name | Country | Contact |
+| --- | --- | --- | --- |
+| May (TBC)  | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk | 
+| May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr |
+| May (TBC) | UEA, Norwich | England | uea.korfball@uea.ac.uk |
+| June (TBC) | Sheffield | England | sheffieldcitykorf@gmail.com |
+| June (TBC) | Bristol University | England | korfballbristoluni@gmail.com |
+| June (TBC) | Nomads, London | England | info@nomadskorfball.com |
+| June (TBC) | Castle | England | castlekc@hotmail.com |
+| June (TBC) | Croydon, London | England | tournament@croydonkorfball.com |
+| July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk |
+| July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com |
+| August (TBC) | Oxford | England| oxfordcitykorfballtournament@gmail.com |
+| August (TBC) | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com |
+| August (TBC) | Didcot | England | didcotkorfball@hotmail.co.uk |
+| August (TBC) | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com |
+| August (TBC) | Velocitas, Leiderdorp | Netherlands | TBC |
 
 # FAQs
 
