@@ -6,7 +6,7 @@
 | 12/13 Apr | E.S.K.V. Attila (Students only) | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | [Student Sports Centre, Eindhoven](https://maps.app.goo.gl/PwSufhMimhuR8WPA7) |
 | 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | [Gymnase de Villaine](https://maps.app.goo.gl/kDiApFgcHJsgCHXUA) |
 | 31 May | Gloucester | England | gloskorf@yahoo.co.uk | [Old Richians RFC](https://maps.app.goo.gl/xZDcXdivpiE57zW9A) |
-| 1 June | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
+| 1 June (*Sunday*) | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
 | 14 June | Bristol | England | bristolkorfballtournament@gmail.com | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
 | 19 July | Exeter | England | exeter.korfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
