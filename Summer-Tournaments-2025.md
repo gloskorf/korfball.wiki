@@ -6,7 +6,9 @@
 | 12/13 Apr | E.S.K.V. Attila (Students only) | Netherlands | [Tournament Webpage](https://tournament.eskvattila.nl/) | [Student Sports Centre, Eindhoven](https://maps.app.goo.gl/PwSufhMimhuR8WPA7) |
 | 17/18 May | Massy, Paris | France | communication.maskorfbal91@gmail.com | [Gymnase de Villaine](https://maps.app.goo.gl/kDiApFgcHJsgCHXUA) |
 | 31 May | Gloucester | England | gloskorf@yahoo.co.uk | [Old Richians RFC](https://maps.app.goo.gl/xZDcXdivpiE57zW9A) |
+| 31 May | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk | [West Sands](https://maps.app.goo.gl/RUUMzKLUFgeesCqs8) |
 | 1 June (*Sunday*) | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
+| 1 June (*Sunday*) | Nomads, London | England | info@nomadskorfball.com | [Cheam Sports Club](https://maps.app.goo.gl/aKkx3UsWT3Sz4gmh7) |
 | 14 June | Bristol | England | bristolkorfballtournament@gmail.com | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
 | 19 July | Exeter | England | uoekorfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
@@ -16,12 +18,10 @@
 
 | Date | Name | Country | Contact |
 | --- | --- | --- | --- |
-| May (TBC)  | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk | 
 | May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr |
 | May (TBC) | UEA, Norwich | England | uea.korfball@uea.ac.uk |
 | June (TBC) | Sheffield | England | sheffieldcitykorf@gmail.com |
 | June (TBC) | Bristol University | England | korfballbristoluni@gmail.com |
-| June (TBC) | Nomads, London | England | info@nomadskorfball.com |
 | June (TBC) | Castle | England | castlekc@hotmail.com |
 | June (TBC) | Croydon, London | England | tournament@croydonkorfball.com |
 | July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk |
