@@ -9,7 +9,7 @@
 | 31 May | St Andrews (Beach) | Scotland | korfball@st-andrews.ac.uk | [West Sands](https://maps.app.goo.gl/RUUMzKLUFgeesCqs8) |
 | 1 June (*Sunday*) | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
 | 1 June (*Sunday*) | Nomads, London | England | info@nomadskorfball.com | [Cheam Sports Club](https://maps.app.goo.gl/aKkx3UsWT3Sz4gmh7) |
-| 14 June | Bristol | England | bristolkorfballtournament@gmail.com | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
+| 14 June | Bristol | England | bristolkorfballtournament@gmail.com / [Sign-up](https://docs.google.com/forms/d/e/1FAIpQLSeediZwMnNeWb8z99eYYa7G1INIcWPbtL-JXenrkIvEo1yzow/viewform) / [Updates](https://www.bristolcitykorfball.co.uk/tournament/2025) | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
 | 19 July | Exeter | England | uoekorfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
 | 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
