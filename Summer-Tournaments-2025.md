@@ -12,8 +12,9 @@
 | 14 June | Bristol | England | bristolkorfballtournament@gmail.com / [Sign-up](https://docs.google.com/forms/d/e/1FAIpQLSeediZwMnNeWb8z99eYYa7G1INIcWPbtL-JXenrkIvEo1yzow/viewform) / [Updates](https://www.bristolcitykorfball.co.uk/tournament/2025) | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
 | 19 July | Exeter | England | uoekorfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
-| 2 August | Oxford | England| oxfordcitykorfballtournament@gmail.com | [Oxford Rugby Club](https://g.co/kgs/cVNcctX) |
+| 2 August | Oxford | England| oxfordcitykorfballtournament@gmail.com | [Oxford Rugby Club](https://maps.app.goo.gl/3k7oFin9GS3ZVcya7) |
 | 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
+| 16 August | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com | [Cardiff Beach Volleyball Courts, Victoria Park](https://maps.app.goo.gl/PKxuUiDTJoxebRmx9) (TBC!)|
 
 # What other tournaments might there be?
 
@@ -27,7 +28,6 @@
 | June (TBC) | Croydon, London | England | tournament@croydonkorfball.com |
 | July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk |
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com |
-| August (TBC) | Cardiff Beach Korf | Wales| walesbeachkorf@gmail.com |
 | August (TBC) | Didcot | England | didcotkorfball@hotmail.co.uk |
 | August (TBC) | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com |
 | August (TBC) | Velocitas, Leiderdorp | Netherlands | TBC |
