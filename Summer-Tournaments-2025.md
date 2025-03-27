@@ -11,7 +11,7 @@
 | $\color{red}\text{Sunday}$ 1 June | Nomads, London | England | info@nomadskorfball.com | [Cheam Sports Club](https://maps.app.goo.gl/aKkx3UsWT3Sz4gmh7) |
 | 14 June | Bristol | England | bristolkorfballtournament@gmail.com / [Sign-up](https://docs.google.com/forms/d/e/1FAIpQLSeediZwMnNeWb8z99eYYa7G1INIcWPbtL-JXenrkIvEo1yzow/viewform) / [Updates](https://www.bristolcitykorfball.co.uk/tournament/2025) | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
-| 19 July | Exeter | England | uoekorfball@gmail.com | [University of Exeter Sports Park ](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
+| 19 July | Exeter | England | uoekorfball@gmail.com / [Sign-up form](https://forms.gle/xp5uCJdyTdWwTn9PA) | [University of Exeter Sports Park](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
 | 2 August | Oxford | England| oxfordcitykorfballtournament@gmail.com | [Oxford Rugby Club](https://maps.app.goo.gl/3k7oFin9GS3ZVcya7) |
 | 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
 | 16 August | Cardiff (Beach)| Wales| walesbeachkorf@gmail.com | [Cardiff Beach Volleyball Courts, Victoria Park](https://maps.app.goo.gl/PKxuUiDTJoxebRmx9) (TBC!)|
