@@ -14,7 +14,7 @@
 | 19 July | Exeter | England | uoekorfball@gmail.com / [Sign-up form](https://forms.gle/xp5uCJdyTdWwTn9PA) | [University of Exeter Sports Park](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
 | 2 August | Oxford | England| oxfordcitykorfballtournament@gmail.com | [Oxford Rugby Club](https://maps.app.goo.gl/3k7oFin9GS3ZVcya7) |
 | 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
-| 16 August | Cardiff (Beach)| Wales| walesbeachkorf@gmail.com | [Cardiff Beach Volleyball Courts, Victoria Park](https://maps.app.goo.gl/PKxuUiDTJoxebRmx9) (TBC!)|
+| 16 August | Cardiff (Beach)| Wales| walesbeachkorf@gmail.com | [Cardiff Beach Volleyball Courts, Victoria Park](https://maps.app.goo.gl/PKxuUiDTJoxebRmx9)|
 
 # What other tournaments might there be?
 
