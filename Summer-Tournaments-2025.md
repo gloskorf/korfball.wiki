@@ -17,6 +17,7 @@
 | 2 August | Oxford | England| oxfordcitykorfballtournament@gmail.com | [Oxford Rugby Club](https://maps.app.goo.gl/3k7oFin9GS3ZVcya7) |
 | 9 August | Leicester | England | leicesterweekend@gmail.com | [Leicester Lions RFC](https://maps.app.goo.gl/y1Bt5E47tZ1j7mtS8) |
 | 16 August | Cardiff (Beach)| Wales| walesbeachkorf@gmail.com | [Cardiff Beach Volleyball Courts, Victoria Park](https://maps.app.goo.gl/PKxuUiDTJoxebRmx9)|
+| 16 August | Didcot | England | didcotkorfball@hotmail.co.uk| [Boundary Park, Didcot](https://maps.app.goo.gl/S73ZxnjuacLuFGT3A)|
 
 # What other tournaments might there be?
 
@@ -28,7 +29,6 @@
 | June (TBC) | Croydon, London | England | tournament@croydonkorfball.com |
 | July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk |
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com |
-| August (TBC) | Didcot | England | didcotkorfball@hotmail.co.uk |
 | August (TBC) | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com |
 | August (TBC) | Velocitas, Leiderdorp | Netherlands | TBC |
 
