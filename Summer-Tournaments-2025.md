@@ -12,6 +12,7 @@
 | $\color{red}\text{Sunday}$ 1 June | Nomads, London | England | info@nomadskorfball.com | [Cheam Sports Club](https://maps.app.goo.gl/aKkx3UsWT3Sz4gmh7) |
 | 7 June | Sheffield | England | sheffieldcitykorf@gmail.com | [Forge Valley School](https://maps.app.goo.gl/GmnbtRdRbjZxYa92A) |
 | 14 June | Bristol | England | bristolkorfballtournament@gmail.com / [Sign-up](https://docs.google.com/forms/d/e/1FAIpQLSeediZwMnNeWb8z99eYYa7G1INIcWPbtL-JXenrkIvEo1yzow/viewform) / [Updates](https://www.bristolcitykorfball.co.uk/tournament/2025) | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
+| $\color{red}\text{Sunday}$ 29 June | Croydon, London | England | tournament@croydonkorfball.com | [Old Coulsdon Colts FC](https://www.occfc.com/contact) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
 | 19 July | Exeter | England | uoekorfball@gmail.com / [Sign-up form](https://forms.gle/xp5uCJdyTdWwTn9PA) | [University of Exeter Sports Park](https://maps.app.goo.gl/WHsBDox2azH2mwA3A) |
 | 2 August | Oxford | England| oxfordcitykorfballtournament@gmail.com | [Oxford Rugby Club](https://maps.app.goo.gl/3k7oFin9GS3ZVcya7) |
@@ -26,7 +27,6 @@
 | May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr |
 | June (TBC) | Bristol University | England | korfballbristoluni@gmail.com |
 | June (TBC) | Castle | England | castlekc@hotmail.com |
-| June (TBC) | Croydon, London | England | tournament@croydonkorfball.com |
 | July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk |
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com |
 | August (TBC) | Mavs Mania, Edinburgh | Scotland | edmavericks@gmail.com |
