@@ -11,6 +11,7 @@
 | $\color{red}\text{Sunday}$ 1 June | Dundee | Scotland | korfballdundee@gmail.com | [Dundee International Sports Centre](https://maps.app.goo.gl/VWWTVbstYN3tkus3A)|
 | $\color{red}\text{Sunday}$ 1 June | Nomads, London | England | info@nomadskorfball.com | [Cheam Sports Club](https://maps.app.goo.gl/aKkx3UsWT3Sz4gmh7) |
 | 7 June | Sheffield | England | sheffieldcitykorf@gmail.com | [Forge Valley School](https://maps.app.goo.gl/GmnbtRdRbjZxYa92A) |
+| $\color{red}\text{Sunday}$ 8 June | Bristol University | England | [Sign-up form](https://forms.gle/4FdoSrSGSsCGyf236) / korfballbristoluni@gmail.com | [Coombe Dingle Sports Complex](https://maps.app.goo.gl/6S2YipAFezHZYKan8) |
 | 14 June | Bristol | England | bristolkorfballtournament@gmail.com / [Sign-up](https://docs.google.com/forms/d/e/1FAIpQLSeediZwMnNeWb8z99eYYa7G1INIcWPbtL-JXenrkIvEo1yzow/viewform) / [Updates](https://www.bristolcitykorfball.co.uk/tournament/2025) | [Cotham Rugby Club](https://maps.app.goo.gl/8RGsaULeH5byLkbs6) |
 | $\color{red}\text{Sunday}$ 29 June | Croydon, London | England | tournament@croydonkorfball.com | [Old Coulsdon Colts FC](https://www.occfc.com/contact) |
 | 12/13 July | Nitra | Slovakia | kknitra@gmail.com / [Facebook](https://www.facebook.com/IKWNitra/)| |
@@ -26,7 +27,6 @@
 | Date | Name | Country | Contact |
 | --- | --- | --- | --- |
 | May (TBC) | Salamanders, Beauvais (north of Paris) | France | secretariat@korfbal-oise.fr |
-| June (TBC) | Bristol University | England | korfballbristoluni@gmail.com |
 | June (TBC) | Castle | England | castlekc@hotmail.com |
 | July (TBC) | Korfstock, Milton Keynes | England | korfstock@mkkorfball.co.uk |
 | July (TBC) | Buckingham Royals | England | royalskorfball@gmail.com |
